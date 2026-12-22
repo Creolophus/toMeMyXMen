@@ -6,8 +6,7 @@ Quantumult X 与 Shadowrocket 的去广告规则目录。每个应用单独订�
 
 | 资源 | Quantumult X | Shadowrocket |
 | --- | --- | --- |
-| 导入测试 | [一键导入](https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FCreolophus%2FtoMeMyXMen%2Fmain%2FQuantumultX%2FExample.conf%2C%20tag%3D%E5%AF%BC%E5%85%A5%E6%B5%8B%E8%AF%95%2C%20update-interval%3D86400%2C%20opt-parser%3Dfalse%2C%20enabled%3Dtrue%22%5D%7D) · [原文件](https://raw.githubusercontent.com/Creolophus/toMeMyXMen/main/QuantumultX/Example.conf) | [模块地址](https://raw.githubusercontent.com/Creolophus/toMeMyXMen/main/Shadowrocket/Example.sgmodule) |
-| duoer | [一键导入](https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FCreolophus%2FtoMeMyXMen%2Fmain%2FQuantumultX%2Fduoer.conf%2C%20tag%3Dduoer%2C%20update-interval%3D86400%2C%20opt-parser%3Dfalse%2C%20enabled%3Dtrue%22%5D%7D) · [原文件](https://raw.githubusercontent.com/Creolophus/toMeMyXMen/main/QuantumultX/duoer.conf) | [模块地址](https://raw.githubusercontent.com/Creolophus/toMeMyXMen/main/Shadowrocket/duoer.sgmodule) |
+| duoer | [一键导入](https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FCreolophus%2FtoMeMyXMen%2Fmain%2FQuantumultX%2Fduoer.conf%2C%20tag%3Dduoer%2C%20update-interval%3D86400%2C%20opt-parser%3Dfalse%2C%20enabled%3Dtrue%22%5D%7D) · [原文件](https://raw.githubusercontent.com/Creolophus/toMeMyXMen/main/QuantumultX/duoer.conf) | [一键导入](shadowrocket://install?module=https://raw.githubusercontent.com/Creolophus/toMeMyXMen/main/Shadowrocket/duoer.sgmodule) · [模块地址](https://raw.githubusercontent.com/Creolophus/toMeMyXMen/main/Shadowrocket/duoer.sgmodule) |
 
 ## 在手机上安装
 
@@ -18,6 +17,7 @@ Quantumult X 与 Shadowrocket 的去广告规则目录。每个应用单独订�
 ```text
 shadowrocket://install?module=https://raw.githubusercontent.com/Creolophus/toMeMyXMen/main/Shadowrocket/Example.sgmodule
 ```
+
 
 安装后，在重写资源或模块列表中确认「导入测试」已启用。测试完成后可直接移除。浏览器可能自动升级到 HTTPS，这种请求不会命中测试规则。
 
