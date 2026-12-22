@@ -1,0 +1,10 @@
+#!name=duoer
+#!desc=测试环境 · 修改能量、加成和学习进度请求
+
+[Script]
+duoer-energy = type=http-request, pattern=^https://ios-api-2\.duolingo\.cn/[\d-]+/batch/?(?:\?.*)?$, requires-body=1, script-path=https://raw.githubusercontent.com/Creolophus/toMeMyXMen/main/Scripts/duoer/energy.js
+duoer-hasBoost = type=http-request, pattern=^https://ios-api-2\.duolingo\.cn/[\d-]+/sessions/[^/?#]+/?(?:\?.*)?$, requires-body=1, script-path=https://raw.githubusercontent.com/Creolophus/toMeMyXMen/main/Scripts/duoer/hasBoost.js
+duoer-progress-batch = type=http-request, pattern=^https://goals-api\.duolingo\.cn(?::443)?/users/[^/?]+/progress/batch/?(?:\?.*)?$, requires-body=1, script-path=https://raw.githubusercontent.com/Creolophus/toMeMyXMen/main/Scripts/duoer/progress-batch.js
+
+[MITM]
+hostname = %APPEND% ios-api-2.duolingo.cn, goals-api.duolingo.cn

@@ -1,0 +1,5 @@
+#!name=导入测试
+#!desc=只拦截示例域名下的 HTTP 测试路径
+
+[URL Rewrite]
+^http://example\.com/ads/banner\.js(\?.*)?$ - reject
