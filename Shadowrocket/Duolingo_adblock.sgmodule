@@ -1,0 +1,10 @@
+#!name=多邻国去广告
+#!desc=拦截插屏视频及两个推广接口
+
+[URL Rewrite]
+^https://simg-ssl\.duolingo\.com/videos/promo/DuolingoInterstitial_[^/?]+\.mp4(?:\?.*)?$ - reject
+^https://ios-api-2\.duolingo\.cn/[\d-]+/plus-promotions/get-ad-urls/?(?:\?.*)?$ - reject
+^https://ios-api-2\.duolingo\.cn/plus-promotions/ml-predictions/centralized-decision(?:\?.*)?$ - reject
+
+[MITM]
+hostname = %APPEND% simg-ssl.duolingo.com, ios-api-2.duolingo.cn
