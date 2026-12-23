@@ -6,16 +6,16 @@ Quantumult X 与 Shadowrocket 的去广告规则目录。每个应用单独订�
 
 | 资源 | Quantumult X | Shadowrocket |
 | --- | --- | --- |
-| duoer | [一键导入](https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FCreolophus%2FtoMeMyXMen%2Fmain%2FQuantumultX%2Fduoer.conf%2C%20tag%3Dduoer%2C%20update-interval%3D86400%2C%20opt-parser%3Dfalse%2C%20enabled%3Dtrue%22%5D%7D) · [原文件](https://raw.githubusercontent.com/Creolophus/toMeMyXMen/main/QuantumultX/duoer.conf) | [一键导入](shadowrocket://install?module=https://raw.githubusercontent.com/Creolophus/toMeMyXMen/main/Shadowrocket/duoer.sgmodule) · [模块地址](https://raw.githubusercontent.com/Creolophus/toMeMyXMen/main/Shadowrocket/duoer.sgmodule) |
+| duoer | [一键导入](https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FCreolophus%2FtoMeMyXMen%2Fmain%2FQuantumultX%2Fduoer.conf%2C%20tag%3Dduoer@Creo%2C%20update-interval%3D86400%2C%20opt-parser%3Dfalse%2C%20enabled%3Dtrue%22%5D%7D) · [原文件](https://raw.githubusercontent.com/Creolophus/toMeMyXMen/main/QuantumultX/duoer.conf) | [模块地址](https://raw.githubusercontent.com/Creolophus/toMeMyXMen/main/Shadowrocket/duoer.sgmodule) |
 
 ## 在手机上安装
 
 **QuanX** 点击「一键导入」并确认添加远程重写。默认启用，每 24 小时检查更新。若未跳转，可复制「原文件」链接，手动添加到重写资源。
 
-**小火箭** 长按「模块地址」复制链接，在「配置 → 模块」中点「+」添加。也可以复制下方完整链接到 Safari 地址栏打开，确认安装测试模块。
+**小火箭** 长按「模块地址」复制链接，在「配置 → 模块」中点「+」添加。也可以复制下方完整链接到 Safari 地址栏打开，确认安装duoer模块。
 
 ```text
-shadowrocket://install?module=https://raw.githubusercontent.com/Creolophus/toMeMyXMen/main/Shadowrocket/Example.sgmodule
+shadowrocket://install?module=https://raw.githubusercontent.com/Creolophus/toMeMyXMen/main/Shadowrocket/duoer.sgmodule
 ```
 
 
