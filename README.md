@@ -6,7 +6,7 @@ Quantumult X 与 Shadowrocket 的去广告规则目录。每个应用单独订�
 
 | 资源 | Quantumult X | Shadowrocket |
 | --- | --- | --- |
-| 多邻国去广告 | [一键导入](https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FCreolophus%2FtoMeMyXMen%2Fmain%2FQuantumultX%2FDuolingo.conf%2C%20tag%3D%E5%A4%9A%E9%82%BB%E5%9B%BD%E5%8E%BB%E5%B9%BF%E5%91%8A%@Creo2C%20update-interval%3D86400%2C%20opt-parser%3Dfalse%2C%20enabled%3Dtrue%22%5D%7D) · [原文件](https://raw.githubusercontent.com/Creolophus/toMeMyXMen/main/QuantumultX/Duolingo.conf) | [模块地址](https://raw.githubusercontent.com/Creolophus/toMeMyXMen/main/Shadowrocket/Duolingo.sgmodule) |
+| 多邻国去广告 | [一键导入](https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FCreolophus%2FtoMeMyXMen%2Fmain%2FQuantumultX%2FDuolingo_adblock.conf%2C%20tag%3D%E5%A4%9A%E9%82%BB%E5%9B%BD%E5%8E%BB%E5%B9%BF%E5%91%8A%40Creo%2C%20update-interval%3D86400%2C%20opt-parser%3Dfalse%2C%20enabled%3Dtrue%22%5D%7D) · [原文件](https://raw.githubusercontent.com/Creolophus/toMeMyXMen/main/QuantumultX/Duolingo_adblock.conf) | [模块地址](https://raw.githubusercontent.com/Creolophus/toMeMyXMen/main/Shadowrocket/Duolingo_adblock.sgmodule) |
 | duoer | [一键导入](https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FCreolophus%2FtoMeMyXMen%2Fmain%2FQuantumultX%2Fduoer.conf%2C%20tag%3Dduoer@Creo%2C%20update-interval%3D86400%2C%20opt-parser%3Dfalse%2C%20enabled%3Dtrue%22%5D%7D) · [原文件](https://raw.githubusercontent.com/Creolophus/toMeMyXMen/main/QuantumultX/duoer.conf) | [模块地址](https://raw.githubusercontent.com/Creolophus/toMeMyXMen/main/Shadowrocket/duoer.sgmodule) |
 
 ## 在手机上安装
@@ -20,7 +20,7 @@ Quantumult X 与 Shadowrocket 的去广告规则目录。每个应用单独订�
 仅拦截插屏视频和两个推广接口，可独立启用。两端均需开启 HTTPS 解密并信任对应证书。小火箭也可在 Safari 打开以下安装链接。
 
 ```text
-shadowrocket://install?module=https://raw.githubusercontent.com/Creolophus/toMeMyXMen/main/Shadowrocket/Duolingo.sgmodule
+shadowrocket://install?module=https://raw.githubusercontent.com/Creolophus/toMeMyXMen/main/Shadowrocket/Duolingo_adblock.sgmodule
 ```
 
 ### duoer 测试环境
